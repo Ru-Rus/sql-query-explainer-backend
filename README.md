@@ -1,5 +1,6 @@
 # AI SQL Query Explainer — Backend
 
+[![CI](https://github.com/Ru-Rus/sql-query-explainer-backend/actions/workflows/ci.yml/badge.svg)](https://github.com/Ru-Rus/sql-query-explainer-backend/actions/workflows/ci.yml)
 [![Python 3.13](https://img.shields.io/badge/Python-3.13-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-ASGI-009688?style=flat-square&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 [![Google Gemini](https://img.shields.io/badge/AI-Google%20Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white)](https://ai.google.dev/)
